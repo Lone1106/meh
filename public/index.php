@@ -31,6 +31,7 @@ function render_stars(int $rating): string
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
     <title>Meh &mdash; Feedback</title>
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Meh">
